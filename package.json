@@ -1,0 +1,17 @@
+{
+	"private": true,
+	"type": "module",
+	"workspaces": ["server/api", "client", "shared"],
+  "scripts": {
+		"server:build": "npm --workspace=server/api run build",
+		"server:dev": "npm --workspace=server/api run dev",
+		"server:start": "npm --workspace=server/api start",
+		"client:build": "npm --workspace=client/ run build",
+		"client:dev": "npm --workspace=client/ run dev",
+		"client:preview": "npm --workspace=client/ run preview",
+		"shared:build": "npm --workspace=shared/ run build"
+  },
+	"devDependencies": {
+		"typescript": "^5.9.2"
+	}
+}
